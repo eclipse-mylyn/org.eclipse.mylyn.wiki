@@ -4,13 +4,13 @@ Use the Task List to view and manage your tasks. If the task list view
 is not visible, you can open it by navigating to Window -\> Show View
 -\> Other... -\> Mylyn -\> Task List. The Task List contains both "Local
 Tasks" and shared repository tasks that are stored in a task repository
-such as Bugzilla or Trac. Local tasks are typically contained in
+such as Bugzilla or Trac. Local tasks are typically in
 categories, which you can create by right-clicking on the task list and
 selecting New -\> Category. Repository tasks are contained in special
 categories that represent queries.
 
-![Image:Feature-Reference-3.0-Task-List-Categorized1.png](Feature-Reference-3.0-Task-List-Categorized1.png
-"Image:Feature-Reference-3.0-Task-List-Categorized1.png")
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/ea58e2be-2baf-416c-8f3a-94335280baf8)
+
 
 At the top of the Task List, you will find the following buttons and
 features:
@@ -21,8 +21,8 @@ features:
   - **Task Presentation** - Toggle between Scheduled and Categorized
     presentations.
   - **Focus on Workweek** - See only tasks scheduled for this week.
-  - **Find** - search for a task by typing in words from the task
-    summary, or specify specific fields to query. See [Finding
+  - **Find** - Search for a task by typing in words from the task
+    summary or specify specific fields to query. See [Finding
     Tasks](#Finding_Tasks "wikilink") for details.
   - **Working set indicator** - Indicates the currently active working
     set. Use the black arrow on the left to change the working set.
@@ -33,32 +33,34 @@ features:
 ## Finding Tasks
 
 The task list can be filtered by providing a phrase to match against the
-task summary. The phrase must appear in the summary of a task for the
+task summary. The phrase must appear in a task summary for the
 task to be visible when a filter is applied. The task list filter
-operates by searching on a locally-maintained index of the tasks in your
+operates by searching on a locally maintained index of the tasks in your
 task list. (In rare cases, it may be necessary to manually refresh the
 search index by selecting "Refresh Search Index" from the task list
 menu.)
 
   - Search for task summary or task id by entering the value. For
     example, `NullPointerException` or `12345`.
-  - Search for other task fields such as description or assignee by
+  - Search for other task fields, such as description or assignee by
     prefixing them with the field name. For example
     `description:NullPointerException` will search in the task
-    description rather than the summary. Content assist can be used to
-    provide a list of common field names, and will provide a list of
+    description rather than the summary. Content assist can 
+    provide a list of common field names and will provide a list of
     known user names when searching on user fields.
 
-![Image:Task-list-index-reporter.png](Task-list-index-reporter.png
-"Image:Task-list-index-reporter.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/823a0af3-9ceb-4d9e-a9ec-6816c8e39caa)
+
 
   - Search for date ranges by qualifying the range. For example, show
     tasks that were created in the `(past week)`.
 
-![Image:Task-list-index-content-assist.png](Task-list-index-content-assist.png
-"Image:Task-list-index-content-assist.png")
 
-  - Search for an exact phrase by enclosing it in double-quotes. For
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/37b66dd1-8552-4aad-a058-b941601ced85)
+
+
+  - Search for an exact phrase by enclosing it in double quotes. For
     example, `description:"user experience"`.
   - Search for partial words by using the "\*" wildcard. For example,
     `exc*tion` matches both "exclamation" and "exception".
@@ -129,15 +131,17 @@ the toolbar.
 
   - **Categorized** - View tasks grouped by their category
 
-![Image:Feature-Reference-3.0-Task-List-Presentation-Select-Categorized.png](Feature-Reference-3.0-Task-List-Presentation-Select-Categorized.png
-"Image:Feature-Reference-3.0-Task-List-Presentation-Select-Categorized.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/65c7d2c7-bad2-402a-af68-1ead86e06ff2)
+
 
   - **Scheduled** - View tasks grouped by the "*scheduled* date"
 
-![Image:Feature-Reference-3.0-Task-List-Presentation-Select-Scheduled.png](Feature-Reference-3.0-Task-List-Presentation-Select-Scheduled.png
-"Image:Feature-Reference-3.0-Task-List-Presentation-Select-Scheduled.png")
 
-In either presentation, you can toggle the "Focus on Workweek" button.
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/ec562c85-13f9-49a2-a3ef-4a275b5dbe61)
+
+
+You can toggle the "Focus on Workweek" button in either presentation.
 In this mode, only the following tasks will be visible:
 
   - Tasks scheduled for this week.
@@ -151,28 +155,31 @@ list. You can view this legend by selecting "Show UI Legend" from the
 menu that appears when you click the white down arrow next to the
 minimize button in the top right corner of the Task List view.
 
-![Image:Feature-Reference-3.0-UI-Legend.png](Feature-Reference-3.0-UI-Legend.png
-"Image:Feature-Reference-3.0-UI-Legend.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/3b80c017-44dc-491a-a94d-800ff89ee2c5)
+
+
 
 ## Creating New Tasks
-
-![Image:Feature-Reference-3.0-New-Task1.png](Feature-Reference-3.0-New-Task1.png
-"Image:Feature-Reference-3.0-New-Task1.png")
-
 You can create new tasks by clicking on the "New Task" button in the
 Task List's toolbar. This will open the "New Task" dialog and prompt you
 to select a repository. There are two main types of tasks, local tasks
 and repository tasks.
 
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/a333d152-6f95-4263-89d3-4af0f7986a5e)
+
+
 ### Local Tasks
 
-Use local tasks if you do not have a shared task repository or if you
-would like to create a private, personal task that is local to your
+Use local tasks if you do not have a shared task repository or 
+would like to create a private, personal task local to your
 workspace. To create a local task, select **Local Task** and "Finish"
-from the New Task dialog.
+from the New Task dialog or press the **Insert** key to directly create a local task.
 
-![Image:Feature-Guide-3.0-Local-Task1.png](Feature-Guide-3.0-Local-Task1.png
-"Image:Feature-Guide-3.0-Local-Task1.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/e5777fec-3b54-485d-8a81-e6e07dc50cfe)
+
 
 You can then provide the following details about the task.
 
@@ -188,69 +195,69 @@ You can then provide the following details about the task.
         description to the title of the associated URL (page)
       - "Open with Web Browser" button - Open the URL in the integrated
         web browser
-  - **Scheduled For** - Set the date when you will work on this task.
+  - **Scheduled For** - Set when you will work on this task.
     Tasks scheduled for today or a date in the past will appear in blue
     in your task list. Tasks scheduled for future days will appear in
     black. If your task list is in focused mode, only tasks for the
     current week will be visible (unless they have unread changes).
-  - **Due** - Set the date when your task must be completed. Overdue
-    tasks and tasks due today will appear in red in your task list.
-  - **Estimated Hours** - Estimate the number of hours it will take to
+  - **Due** - Set when your task must be completed. Overdue
+    tasks and tasks due today will appear red in your task list.
+  - **Estimated Hours** - Estimate the hours it will take to
     complete this task.
-  - **Active** - Displays the total time that you have worked on this
-    task. Time is only recorded when this task is active and you are
+  - **Active** - Displays the total time you have worked on this
+    task. Time is only recorded when this task is active, and you are
     actively interacting with the system.
   - **Notes** - Record your personal notes about this task.
 
 ### Repository Tasks
 
-Create a new repository task when you would like to share information
-about the task with your team using a task repository such as Bugzilla
-or Trac. To create a new repository task, click on the "New Task" button
-in the Task List's toolbar. You can then select the repository where you
-would like to create a task. If you don't see your team's task
-repository, you will need to configure it in the task repositories view.
-Once you have selected a repository, click "Next". If you are connecting
-to a Bugzilla repository, select a "Product" as a top-level category for
-your task and click "Finish".
+Create a new repository task when you want to share information
+about the task with your team using a task repository such as GitHub
+or Bugzilla. Click the "New Task" button
+in the Task List's toolbar to create a new repository task. You can then select the repository where you
+want to create a task. If you don't see your team's task
+repository, you must configure it in the Task Repositories view.
+Once you have selected a repository, click "Next".
 
-![Image:Feature-Guide-3.0-Repository-Task1.png](Feature-Guide-3.0-Repository-Task1.png
-"Image:Feature-Guide-3.0-Repository-Task1.png")
 
-A new task editor will appear. If you are using Bugzilla, you can enter
-the following information:
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/bf4d0412-279c-4a12-855c-452f9e0845e8)
+
+
+A new task editor will appear. If you are using GitHub, you can enter the following information:
 
 Required
 
   - **Description** - Enter a brief task description in the text box at
     the top (this box does not have a label).
-  - **Component** - Specify a "Component" to further categorize this
-    task within the previously selected "Product".
-  - **Description** - Describe the task in detail.
 
 Optional
-
+  - **Milestone** - Specify a "Milestone" to indicate when you want the issue finished.
+  - **Labels** - Select zero or more labels.
+  - **Description** - Describe the task in detail.
   - You can specify additional information about your tasks in the
     "Attributes" section.
-  - **Personal Planning** - You can enter information in this section
+  - **Private Planning** - You can enter information in this section
     that will be local to your workspace and **not** available on your
     team's task repository. See "Local Tasks" for more information about
     the personal planning fields.
-  - **Assigned to** - Specify who should work on the task. Type the
+  - **Assignee** - Specify who should work on the task. Type the
     first several characters of the person's email address, and then
     press ctrl+space to select the address from a list. A task can be
     assigned to only one person at a time.
-  - **Add CC** - Add the addresses of people who should be notified of
-    changes to this task. You can add multiple addresses, separated by a
-    comma, e.g. (mik.kersten@tasktop.com, steffen.pingel@tasktop.com).
+  - **Add to Category** - Add the task to a local category.
 
 When finished, click "Submit" to add your new task to your team's shared
 task repository.
 
 ## Creating new Queries
 
-![Image:Feature-Reference-3.0-New-Query-Combined.png](Feature-Reference-3.0-New-Query-Combined.png
-"Image:Feature-Reference-3.0-New-Query-Combined.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/824b1aad-aad7-49e2-b74e-28d24e33c730)
+
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/83f75bb5-43e0-431c-9c49-0d21388c6cb8)
+
+
 
 Once you have configured your team's task repository, you can use
 Queries to add tasks to your task list.
@@ -266,45 +273,15 @@ Queries to add tasks to your task list.
     of this query, and then click "Finish". You can provide values for
     only as many parameters as necessary to filter the query results.
 
-If you are using the Bugzilla connector, you can specify the following
-parameters by default. The parameters for most other connectors will be
-similar.
+If you are using the GitHub connector, you can specify the following
+parameters.
 
   - **Query Title** - Label that appears in your task list.
-  - **Summary** - Specify words that must appear in the summary of tasks
-    matched by this query.
-  - **Comment** - Words that must appear in the comments of matching
-    tasks.
-  - **Email** - Specify all or part of an email address. This address is
-    used together with the following options:
-      - **Owner** - The specified email must match the person who the
-        task is assigned to
-      - **Reporter** - The specified email must match the person who
-        created the task
-      - **CC** - The person with the specified email address must be
-        CC'd on the task
-      - **Commenter** - The person with the specified email address must
-        have commented on the task
-      - You can choose from the following options to specify how the
-        email address will be matched:
-          - **substring** - Only a part of the specified address must
-            match
-          - **exact** - The specified email address must match exactly
-          - **regexp** - The email address must match the specified
-            regular expression
-          - **notregexp** - The email address must NOT match the
-            specified regular expression
-  - **Email 2** - You can use this parameter to specify another email
-    address to further restrict the results
-  - **Keywords** - Click the "Select..." button to specify a keyword
-    that must be associated with matching tasks
-  - **Product, Component, Version, ...** - Optionally select parameters
-    to restrict the results to a particular product, version, etc.
-  - **Update Attributes from Repository** - Click this to refresh the
-    available parameters if the project structure on the task
-    respository has changed recently.
-  - **Changed in:** - Only tasks modified within the specified number of
-    days will appear in the query results
+  - **Milestone** - Specify the milestone that you want to include.
+  - **Comment** - Words that must appear in the comments of matching issues.
+  - **Assigned to** - The specified user name must match the person the issue is assigned to. Do not include the @ sign.
+  - **Mentioning** - The specified user name must be mentioned in the issue. Do not include the @ sign.
+  - **Labels** - Check the labels you want to filter on.
 
 ## Scheduling
 
@@ -313,31 +290,31 @@ Two kinds of dates for scheduling are provided.
 **Scheduled Date**
 
   - A soft date used for personal scheduling that can be easily deferred
-    as priorities change. The scheduled date is the date you plan to
+    as priorities change. The scheduled date is when you plan to
     start working on the task.
-  - When a task reaches its scheduled date it will turn blue, indicating
-    that the task should be activated and worked on today.
+  - When a task reaches its scheduled date, it will turn blue, indicating
+    that it should be activated and worked on today.
   - Scheduled dates are private to your local workspace
 
 **Due Date**
 
   - A hard date when the task must be completed. This is often related
     to external constraints such as deadlines.
-  - If you are using a shared task repository, due dates become an
+  - If you use a shared task repository, due dates become an
     attribute of the shared task and will be visible to other team
     members.
   - A task with a due date has a small clock overlay that is blue before
-    the due date and red after.
+    and red after.
 
 ## Synchronization
 
 Repository tasks and queries are synchronized to reflect the latest
-changes on the server. Tasks are synchronized the following ways:
+changes on the server. Tasks are synchronized in the following ways:
 
   - **Automatic Synchronization.** By default, tasks will be
     synchronized with the repository every 20 minutes. Automatic
     synchronization can be disabled via the *Synchronize Automatically*
-    option in the view menu (e.g. when working with intermittently
+    option in the view menu (e.g., when working with intermittently
     available connectivity). The synchronization interval can be changed
     via *Preferences -\> Mylyn -\> Task List*.
 
@@ -357,12 +334,11 @@ changes on the server. Tasks are synchronized the following ways:
 **Disconnected Mode**
 A task repository can be put into Disconnected mode via the right-click
 menu in the *Task Repositories* view. This can be useful if the task
-repository is not currently in use (e.g. you are no longer engaged with
+repository is not currently in use (e.g., you are no longer engaged with
 the project, or the repository is no longer available). The offline
-support will ensure that you can still access tasks that you have worked
+support will ensure that you can still access tasks you have worked
 with via their offline copies, and the Disconnected mode will ensure
-that synchronization warnings do not appear. Note that it is not
-necessary to turn off synchronization or work in Disconnected Mode when
+that synchronization warnings do not appear. Note that turning off synchronization or working in Disconnected Mode is unnecessary when
 working offline.
 
 ## Incoming Changes
@@ -376,26 +352,26 @@ over the task in the Task List to view a summary in a tooltip. You can
 also press F4 to display a tooltip. You may also wish to view the task
 list in "Focus on Workweek" mode, which will filter out tasks without
 incoming changes that are not scheduled or due this week. You can toggle
-"Focus on Workweek" using a button in the Task List's toolbar.
+"Focus on Workweek" using a Task List toolbar button.
 
 ## Reviewing Tasks
 
 The task list has been carefully designed to support quickly reviewing
 tasks. Task reviewing is best done by configuring a query to show the
-tasks that you want to review. Once the tasks are displayed in the Task
+tasks you want to review. Once the tasks are displayed in the Task
 List they can be reviewed one at a time by scrolling through them using
 the keyboard up/down arrows. The task tooltip should provide enough
 detail to do a review and will display information relevant to the
 currently selected task.
 
-To edit the selected task press the enter key, use Ctrl+Enter to open
-the task in the background. To quickly jump to the next unread task hold
-down the Alt-key when pressing up or down. To mark a task as read while
-navigating use Alt+shift+up/down. When reviewing tasks in this way, it
-is best to avoid mouse-based and gesture-based scrolling.
+To edit the selected task, press the enter key and use Ctrl+Enter to open
+the task in the background. Hold
+down the Alt-key when pressing up or down to jump to the next unread task quickly. To mark a task as read while
+navigating, use Alt+shift+up/down. When reviewing tasks this way, avoiding mouse-based and gesture-based scrolling is best.
 
-![Image:Feature-Reference-3.0-Task-List-Tooltip.png](Feature-Reference-3.0-Task-List-Tooltip.png
-"Image:Feature-Reference-3.0-Task-List-Tooltip.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/70e0d360-9a94-487d-8c34-69c98e28634e)
+
 
 ## Task Progress Indicators
 
@@ -419,16 +395,16 @@ those with incoming changes will also show, making the number of tasks
 visible not be a reliable indicator of progress on the tasks planned for
 the week.
 
-![Image:Feature-Reference-3.0-Weekly-Progress.png](Feature-Reference-3.0-Weekly-Progress.png
-"Image:Feature-Reference-3.0-Weekly-Progress.png")
+
+![Feature-Reference-3 0-Weekly-Progress](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/18a68f9e-2291-4ead-9645-95a357ab8cb7)
 
 
 **Category Progress**
 You can hover over categories in the task list to display a tooltip that
 displays a summary of complete and incomplete tasks.
 
-![Image:Feature-Reference-3.0-Category-Progress.png](Feature-Reference-3.0-Category-Progress.png
-"Image:Feature-Reference-3.0-Category-Progress.png")
+
+![Feature-Reference-3 0-Category-Progress](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/8237e7fe-72d2-4b0b-9dc0-56c034333253)
 
 ## Task List Settings and Operations
 
@@ -491,8 +467,7 @@ operations
 
 # Task Repositories
 
-![Image:Feature-Reference-3.0-Add-Task-Repository.png](Feature-Reference-3.0-Add-Task-Repository.png
-"Image:Feature-Reference-3.0-Add-Task-Repository.png")
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/e9d6ffcb-0191-4713-91de-1109aa19f82b)
 
 Use the Task Repositories view to configure Mylyn to connect to your
 team's shared task repository (bug or issue tracker):
@@ -522,29 +497,25 @@ The task editor allows you to view and edit the tasks in your task list.
 Double-click on a task in your task list to open the editor. The
 features of the task editor will vary depending on whether it is a local
 task or a shared repository task. For shared repository tasks, there are
-some differences depending on the type of repository (and corresponding
-connector) that you are using (link: connectors).
+some differences depending on the repository type (and corresponding
+connector) you are using (link: connectors).
 
 ## Repository Task Details
 
 In this section, we describe the task editor for shared bugs in a
-Bugzilla repository. Task editors for other repository types such as
-Trac offer similar functionality.
+GitHub repository. Task editors for other repository types, such as
+Trac may offer more functionality.
 
-![Image:Feature-Reference-3.0-Task-Editor-Top.png](Feature-Reference-3.0-Task-Editor-Top.png
-"Image:Feature-Reference-3.0-Task-Editor-Top.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/28a9838c-c49e-469e-ae30-59cc7586f52a)
+
 
 **Editor toolbar buttons**
 
   - **Synchronize Incoming Changes** - Updates the local copy of the
     task to reflect any changes on the server.
   - **Create a new subtask** - Creates a new task that will be
-    considered a prerequisite to completing the current task. Subtasks
-    appear nested under their parent task in the task list. In Bugzilla
-    terminology, the subtask "Blocks" the parent task and the subtask's
-    ID will appear in the "Blocks:" field of the parent task.
-  - **History** - Displays the task's change history in an internal
-    browser using the web interface.
+    considered a prerequisite to completing the current task (not supported for GitHub)
   - **Open with Web Browser** - Displays the web interface for the task
     in an internal web browser.
   - **Find** - Find text in comments, description, summary and private
@@ -554,14 +525,11 @@ Trac offer similar functionality.
 **Attributes** Use the Attributes section to add or update structured
 information about the task.
 
-**Team Planning** The Team Planning section contains time-related
-information about the task that will be shared with your team. You can
-use the **Due** field to set a due date for your task. On the due date,
-the task will appear in red in your task list.
+**Provate** The Private section contains your personal task notes. They are not shared outside your workspace.
 
 **Attachments** You can attach a file to this task so that a copy will
 be uploaded to your task repository and become available to anyone who
-can access the task.
+can access the task. (not yet supported for GitHub)
 
 To attach a file
 
@@ -598,15 +566,16 @@ duplicates by clicking the "Search" button. This will search the
 repository for a stack trace that matches a stack trace in the task's
 Description field. The results of the duplicate detection show up in the
 Search view. If a match is found, you can open it and comment instead of
-creating a new bug report.
+creating a new bug report. (not supported for GitHub)
 
 **Comments** Use this section to add new comments about the task and
 view all previous comments. Comments you have read previously are
 folded. You can expand and re-read individual comments or click the "+"
 at the top right to expand all comments.
 
-![Image:Feature-Reference-3.0-Task-Editor-Bottom.png](Feature-Reference-3.0-Task-Editor-Bottom.png
-"Image:Feature-Reference-3.0-Task-Editor-Bottom.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/f3e671e9-cc63-4708-a21b-13e6dc7a383a)
+
 
 **Actions** Use this section to change the task's status or reassign the
 task to another person.
@@ -614,26 +583,18 @@ task to another person.
   - **Attach Context** - Uploads information about the resources that
     you have interacted with to the server. The context will appear in
     the attachments list so that others can download it and focus their
-    UI on the resources that you found relevant for this task.
+    UI on the resources that you found relevant for this task. (not yet supported for GitHub)
+  - **Close** - Check the close button to close the issue.
   - **Submit** - Submits all local changes to the task to your team's
     shared task repository.
 
 **People** This section shows the people who are collaborating on the
 task.
 
-  - **Assigned to** - This is the person who is responsible for
+  - **Assignee** - This is the person who is responsible for
     completing the task
   - **Reporter** - This person created the task
-  - **QA Contact** -
-  - **Add CC** - Use this box to add new people to the "CC" list. People
-    on the "CC" list will be notified of any changes to this task. To
-    add a new person, type the start of their email address and then
-    press ctrl+space to complete the address using content assist. You
-    can add several addresses, separated with a comma.
-  - **CC** - This box shows the people who are currently on the "CC"
-    list. To remove a person, simply select their email address so that
-    it is highlighted and click "Submit". You can hold down ctrl to
-    select multiple people.
+
 
 ## Context
 
@@ -666,36 +627,38 @@ required for an element to be displayed in the *Elements* section.
     task will then have the same context as the current task.
   - **Clear Context.** - Removes all context information from the task.
 
-![Image:Feature-Reference-3.0-Context-Tab.png](Feature-Reference-3.0-Context-Tab.png
-"Image:Feature-Reference-3.0-Context-Tab.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/9ebc63ea-34f6-49a8-bd73-5aa395f3fdd9)
+
 
 ## Planning
 
-Use the planning tab to access local information about the task that is
-private to your workspace. You can view the planning tab by selecting it
+Use the planning tab to access local information about the private task to your workspace. You can view the planning tab by selecting it
 in the lower left of the editor window. This tab contains a large area
 where you can enter personal notes about the task. See the local task
 section for more information about fields in the Personal Planning
-section.
+section. (GitHub uses Milestones for planning)
 
-![Image:Feature-Reference-3.0-Planning-Tab.png](Feature-Reference-3.0-Planning-Tab.png
-"Image:Feature-Reference-3.0-Planning-Tab.png")
+
+![Feature-Reference-3 0-Planning-Tab](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/fa6e4fcf-e3ff-4d8c-b7d4-e181d3383c67)
+
 
 # Task-Focused Interface
 
 The task-focused interface is oriented around tasks and offers several
-ways to focus the interface on only what is relevant for the currently
+ways to focus the interface on only what is relevant to the currently
 active task.
 
 ## Focusing Navigator Views
 
-You can focus navigator views (e.g. Package Explorer, Project Explorer,
+If installed, you can focus navigator views (e.g., Package Explorer, Project Explorer,
 Navigator) by toggling the "Focus on Active Task" button in the toolbar.
 When focused, the view will show only the resources that are
 "interesting" for the currently active task.
 
-![Image:Feature-Guide-3.0-Package-Explorer-Focused.png](Feature-Guide-3.0-Package-Explorer-Focused.png
-"Image:Feature-Guide-3.0-Package-Explorer-Focused.png")
+
+![Feature-Guide-3 0-Package-Explorer-Focused](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/18851b7f-cf7e-43dc-9689-a79728974a19)
+
 
 ## Alt+Click Navigation / Show Filtered Children
 
@@ -733,21 +696,22 @@ children.
     interesting (turn from gray to black) but only the most
     recently-clicked one will be selected while Alt is held down.
 
-![Image:Show_filtered_children.png](Show_filtered_children.png
-"Image:Show_filtered_children.png")
+
+![Show_filtered_children](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/bfc9adae-96cf-418a-a073-16f1faaff3cc)
 
 ## Focusing Editors
 
-Some editors such as the Java editor support focusing. Clicking the
+When installed, some editors such as the Java editor support focusing. Clicking the
 Focus button in the toolbar will fold all declarations that are not part
-of the active task context.
+of the active task context. This is also the case in the Outline View.
 
-![Image:Feature-Guide-3.0-Focused-Editor.png](Feature-Guide-3.0-Focused-Editor.png
-"Image:Feature-Guide-3.0-Focused-Editor.png")
+
+![Feature-Guide-3 0-Focused-Editor](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/72b7af80-8c12-4e82-8519-64170ca87740)
+
 
 ## Task-focused Ordering
 
-When a task is active, elements that are interesting are displayed more
+When a task is active, interesting elements are displayed more
 prominently. For example, when you open the Java Open Type dialog
 (Ctrl+Shift+T), types that are interesting for the active task are shown
 first. Similarly, when you use ctrl+space to autocomplete a method name
@@ -757,8 +721,8 @@ displayed at the top.
 ## Working Set Integration
 
 When Focus is applied to a navigator view, the working sets filter for
-that navigator view will be disabled. This ensures that you see all
-interesting elements when working on a task that spans working sets. To
+that navigator view will be disabled. This ensures you see all
+interesting elements when working on a task spanning working sets. To
 enforce visibility of only elements within one working set, do the
 following:
 
@@ -775,8 +739,9 @@ recently active tasks. The active task can also be deactivated via
 multi-tasking without the *Task List* view visible. These actions appear
 in the *Navigate* menu.
 
-![Image:Feature-Reference-3.0-Open-Task.png](Feature-Reference-3.0-Open-Task.png
-"Image:Feature-Reference-3.0-Open-Task.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/87b73f56-cf13-43dd-a112-45fe73930f4c)
+
 
 ## Task Hyperlinking
 
