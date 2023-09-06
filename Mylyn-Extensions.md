@@ -9,15 +9,7 @@ on bug reports.
 
 # Distributions
 
-## [Embarcadero JBuilder](http://www.codegear.com/products/jbuilder)
-
-JBuilder 2008 bundles Mylyn and includes a task repository connector for
-XPlanner. For more information see the [video
-documentation](http://dn.codegear.com/article/33880#31MylarXPlannerandBugzilla).
-
-**License:** Commercial **Status:** mature **Compatibility:** Mylyn 3.0
-
-## [SpringSource Tool Suite](http://springsource.com/products/suite/sts)
+## [SpringSource Tool Suite](https://springsource.com/products/suite/sts)
 
 The SpringSource Tool Suite is an Eclipse and Mylyn-powered development
 environment for building enterprise applications using the Spring
