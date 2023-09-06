@@ -1006,20 +1006,20 @@ Mylyn allows you to collaborate on tasks via a shared task repository,
 also known as bug tracking systems. In order to collaborate, you need to
 have a **Connector** to your particular repository.
 
-See [Mylyn Extensions](Mylyn/Extensions "wikilink") for a list of
+See [Mylyn Extensions](https://wiki.eclipse.org/Mylyn/Extensions "wikilink") for a list of
 available connectors.
 
 ## Bugzilla Connector
 
-  - See the [Bugzilla Connector](Mylyn/Bugzilla_Connector "wikilink")
+  - See the [Bugzilla Connector](https://wiki.eclipse.org/Mylyn/Bugzilla_Connector "wikilink")
     wiki page.
   - See [Bugzilla Connector
-    Troubleshooting](Mylyn/FAQ#Bugzilla_Connector "wikilink").
+    Troubleshooting](https://wiki.eclipse.org/Mylyn/FAQ#Bugzilla_Connector "wikilink").
 
 ## Trac Connector
 
 See [Trac Connector
-Troubleshooting](Mylyn/FAQ#Trac_Connector "wikilink").
+Troubleshooting](https://wiki.eclipse.org/Mylyn/FAQ#Trac_Connector "wikilink").
 
 ## Generic Web Templates Connector
 
