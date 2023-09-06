@@ -764,8 +764,10 @@ does not have a rich editor, the event details will be placed into the
 clipboard so that you can paste them into the web-based editor that will
 be opened automatically.
 
-![Image:Feature-Reference-3.0-Error-Log.png](Feature-Reference-3.0-Error-Log.png
-"Image:Feature-Reference-3.0-Error-Log.png")
+
+![image](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/ee40d8fe-33e9-47e9-99b4-1e93fc02e60b)
+
+
 
 # Team Support
 
@@ -775,10 +777,10 @@ Subversion. CVS support is available out-of-the-box and task-focused
 interface integration for Subversion is available via the Subclipse or
 Subversive plugins.
 
-## Task-focused Change Sets
+## Task-focused Change Sets (Not supported for EGit)
 
 When working with a source code repository, you can commit or update
-only the resources that are in the context of a particular task. This
+only the resources in the context of a particular task. This
 helps you work on several tasks concurrently and avoid polluting your
 workspace with changes that are not relevant to the current task.
 
@@ -789,19 +791,20 @@ next to "Show File System Resources" in the Synchronize view toolbar and
 select "Change Sets". Note that change sets are not currently supported
 in the EGit connector.
 
-You can now synchronize resources in your workspace as usual (e.g. by
+You can now synchronize resources in your workspace as usual (e.g., by
 right-clicking on a resource in the navigator and selecting "Team" -\>
 "Synchronize with Repository". Your resources will now be grouped by
 change sets corresponding to tasks. Expanding the task shows individual
 resources. Changed resources that are not a part of any task context
-will appear under the root of the Synchronize view. If needed missing
+will appear under the root of the Synchronize view. If needed, missing
 resources can be added to the task context Change Set via the
 Synchronize View by right+clicking the resource and selecting "Add to"
 and then selecting the corresponding task. Select "no set" to remove a
 resource from a change set.
 
-![Image:Feature-Reference-3.0-Change-Sets.png](Feature-Reference-3.0-Change-Sets.png
-"Image:Feature-Reference-3.0-Change-Sets.png")
+
+![Feature-Reference-3 0-Change-Sets](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/baaabfed-bf0b-484a-bc8b-87337f4fc647)
+
 
 You can use buttons in the toolbar of the Synchronize view to change
 modes as follows:
@@ -822,9 +825,8 @@ Right-clicking a Change Set provides access to the following operations:
 ## Automatic Commit Messages
 
 When using task-focused change sets as described above, commit messages
-are automatically be generated based on the task whose resources are
-being commited. By default, the commit message includes information such
-as the task ID, description, and URL. To change the template for these
+can automatically be generated based on the task whose resources are
+being committed. The commit message may include the task ID, description, and URL by default. To change the template for these
 commit messages, navigate to Window -\> Preferences -\> Mylyn -\> Team.
 
 Note that for EGit, Task-focused Change Sets are not supported, however
@@ -841,16 +843,17 @@ context.
 
 1.  Activate the task containing the patch.
 2.  Apply the patch. If you are using automatic change sets, this will
-    cause the change set created by Mylyn to contain the outoing
-    changes. If it doesn't you can use the *Add to* action on the popup
+    cause the change set created by Mylyn to contain the outgoing
+    changes. If it doesn't, you can use the *Add to* action on the popup
     menu to add the elements to the corresponding change set.
 3.  Invoke the *Add to Task Context* action on the change set node,
     causing all of the changed files to be added to the task context.
-    You can also invoke this action on a selection one or more elements
-    (e.g. files) in the view.
+    You can also invoke this action on a selection of one or more elements
+    (e.g., files) in the view.
 
-![Image:Feature-Reference-3.0-Add-To-Context.png](Feature-Reference-3.0-Add-To-Context.png
-"Image:Feature-Reference-3.0-Add-To-Context.png")
+
+![Feature-Reference-3 0-Add-To-Context](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/c08f0f38-b716-4ed5-a9c1-3fc75651c2d0)
+
 
 # Shortcuts
 
@@ -1137,8 +1140,5 @@ above (either from popup context menu in the Task List view or using a
     there is a "Preview" button. You can use it to test your query
     pattern.
 
-![Image:Generic-web-repository-settings.gif](Generic-web-repository-settings.gif
-"Image:Generic-web-repository-settings.gif")
 
-[Category:Draft Documentation](Category:Draft_Documentation "wikilink")
-[Category:Mylyn](Category:Mylyn "wikilink")
+![Generic-web-repository-settings](https://github.com/eclipse-mylyn/org.eclipse.mylyn/assets/180969/634dffd4-21ac-40b2-afc4-8418e5640388)
